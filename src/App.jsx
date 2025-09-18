@@ -1,36 +1,34 @@
-import { useState } from 'react'
-import reactLogo from './assets/react.svg'
-import viteLogo from '/vite.svg'
-import { Button } from '@/components/ui/button.jsx'
-import './App.css'
+
+import React from 'react';
+import './App.css';
 
 function App() {
-  const [count, setCount] = useState(0)
-
   return (
-    <>
-      <div>
-        <a href="https://vite.dev" target="_blank">
-          <img src={viteLogo} className="logo" alt="Vite logo" />
-        </a>
-        <a href="https://react.dev" target="_blank">
-          <img src={reactLogo} className="logo react" alt="React logo" />
-        </a>
-      </div>
-      <h1>Vite + React</h1>
-      <div>
-        <Button onClick={() => setCount((count) => count + 1)}>
-          count is {count}
-        </Button>
-        <p>
-          Edit <code>src/App.jsx</code> and save to test HMR
-        </p>
-      </div>
-      <p className="read-the-docs">
-        Click on the Vite and React logos to learn more
-      </p>
-    </>
-  )
+    <div className="app-container">
+      <header className="app-header">
+        <h1>Paraki Recife</h1>
+        <p className="slogan">O jeito inteligente de estacionar.</p>
+      </header>
+      <main className="app-main">
+        <section className="info-section">
+          <h2>Isenção da Zona Azul</h2>
+          <p className="exemption-message">
+            Atenção! A cobrança da Zona Azul está isenta a partir das 00h de sexta-feira até as 05h de segunda-feira.
+            Aproveite seu estacionamento sem preocupações durante este período!
+          </p>
+        </section>
+        <section className="contact-section">
+          <h2>Entre em Contato</h2>
+          <p>Para mais informações, entre em contato conosco.</p>
+        </section>
+      </main>
+      <footer className="app-footer">
+        <p>&copy; 2025 Paraki Recife. Todos os direitos reservados.</p>
+      </footer>
+    </div>
+  );
 }
 
-export default App
+export default App;
+
+
